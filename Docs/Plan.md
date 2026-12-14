@@ -10,7 +10,7 @@ One dataset drives both views: each polity's territory at each date gives its ba
 
 ## Data
 
-- **Primary: Cliopatria** (Seshat Global History Databank). One GeoJSON of 1,800+ polities, 3400 BCE to 2024 CE, with dated borders. Mostly leaves out polities under 5,000 km² or lasting under 50 years. Source: github.com/Seshat-Global-History-Databank/cliopatria; paper: Cioni et al., *Scientific Data* 12(1), 2025, doi:10.1038/s41597-025-04516-9. **Licence and attribution terms: unverified; check before publishing.**
+- **Primary: Cliopatria** (Seshat Global History Databank). One GeoJSON of 1,800+ polities, 3400 BCE to 2024 CE, with dated borders. Mostly leaves out polities under 5,000 km² or lasting under 50 years. Source: github.com/Seshat-Global-History-Databank/cliopatria; paper: Cioni et al., *Scientific Data* 12(1), 2025, doi:10.1038/s41597-025-04516-9. **Licence verified 2026-12-14: CC BY 4.0** (`LICENSE.md` on `main`).
 - **Fallback: historical-basemaps** (github.com/aourednik/historical-basemaps). Per-year GeoJSON snapshots, but only for some years. Listed as GPL-3.0 by a third party; **unverified**.
 - **Offline build** (Python, GeoPandas), committed with the site:
   1. Area per polity on a fixed time grid: every 10 years, or yearly after 1500. Use an equal-area projection for km².
