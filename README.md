@@ -2,8 +2,8 @@
 
 Histomap-style world history flow chart sized by measured land area (km²), paired with a synchronized world borders map.
 
-- **Domain:** `https://history.weirengames.com`
-- **Hub:** `https://weirengames.com`
+- **Domain:** `https://weirengames.com/history/`
+- **Hub:** `WorldInCharts`, which builds and publishes this page. After pushing here: `gh workflow run pages.yml -R tjchan96/WorldInCharts`
 - **Plan:** [Docs/Plan.md](Docs/Plan.md)
 - **Decisions:** [Docs/Decisions.md](Docs/Decisions.md)
 

@@ -9,11 +9,11 @@ if (!app) throw new Error("Missing #app container");
 app.innerHTML = `
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="https://weirengames.com/">WeirenGames</a>
+      <a class="brand" href="/">WeirenGames</a>
       <nav class="nav" aria-label="Main">
-        <a href="https://weirengames.com/">Games</a>
+        <a href="/">Games</a>
         <a class="active" href="./" aria-current="page">History</a>
-        <a href="https://stats.weirengames.com/">Stats</a>
+        <a href="/stats/">Stats</a>
       </nav>
     </div>
   </header>
