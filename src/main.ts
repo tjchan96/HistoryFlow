@@ -9,13 +9,11 @@ if (!app) throw new Error("Missing #app container");
 app.innerHTML = `
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="https://worldincharts.com" title="Back to World in Charts hub">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>World in Charts</span>
-      </a>
-      <nav class="nav" aria-label="Sites">
-        <a class="active" href="./" aria-current="page" title="HistoryFlow (current site)">History</a>
-        <a href="https://stats.worldincharts.com" title="Switch to StatsQA">Stats</a>
+      <a class="brand" href="https://weirengames.com/">WeirenGames</a>
+      <nav class="nav" aria-label="Main">
+        <a href="https://weirengames.com/">Games</a>
+        <a class="active" href="./" aria-current="page">History</a>
+        <a href="https://stats.weirengames.com/">Stats</a>
       </nav>
     </div>
   </header>
@@ -23,7 +21,7 @@ app.innerHTML = `
   <main class="container workspace">
     <section class="header-bar">
       <div>
-        <p class="eyebrow">history.worldincharts.com · Cliopatria (CC BY 4.0)</p>
+        <p class="eyebrow">Cliopatria (CC BY 4.0)</p>
         <h1>HistoryFlow</h1>
       </div>
       <div class="controls" role="toolbar" aria-label="Chart controls">

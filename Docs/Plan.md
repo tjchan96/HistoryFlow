@@ -33,7 +33,7 @@ One dataset drives both views: each polity's territory at each date gives its ba
 
 ## Stack
 
-Static site: Vite + TypeScript, D3, MapLibre. Hosted on GitHub Pages at `history.worldincharts.com`, no backend.
+Static site: Vite + TypeScript, D3, MapLibre. Hosted on GitHub Pages at `history.weirengames.com`, no backend.
 
 ## Milestones
 

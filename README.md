@@ -2,8 +2,8 @@
 
 Histomap-style world history flow chart sized by measured land area (km²), paired with a synchronized world borders map.
 
-- **Domain:** `https://history.worldincharts.com`
-- **Hub:** `https://worldincharts.com`
+- **Domain:** `https://history.weirengames.com`
+- **Hub:** `https://weirengames.com`
 - **Plan:** [Docs/Plan.md](Docs/Plan.md)
 - **Decisions:** [Docs/Decisions.md](Docs/Decisions.md)
 

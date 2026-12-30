@@ -58,12 +58,11 @@ export class WorldBordersMap {
     const h = rect.height;
     if (w <= 0 || h <= 0) return;
 
-    const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    ctx.fillStyle = dark ? "#141a22" : "#eaf0f5";
+    ctx.fillStyle = "#0a1a30";
     ctx.fillRect(0, 0, w, h);
 
     // Subtle lat/lon graticule
-    ctx.strokeStyle = dark ? "rgba(255,255,255,0.06)" : "rgba(30,91,138,0.10)";
+    ctx.strokeStyle = "rgba(255,255,255,0.06)";
     ctx.lineWidth = 1;
     for (let lon = -150; lon <= 150; lon += 30) {
       const [x] = this.project(lon * 10, 0, w, h);
@@ -81,7 +80,7 @@ export class WorldBordersMap {
     }
 
     if (!this.borders) {
-      ctx.fillStyle = dark ? "#a3aab5" : "#5a626e";
+      ctx.fillStyle = "#98a6bf";
       ctx.font = "13px -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif";
       ctx.textAlign = "center";
       ctx.fillText("Loading historical borders...", w * 0.5, h * 0.5);
@@ -104,7 +103,7 @@ export class WorldBordersMap {
 
       ctx.fillStyle = polity.color;
       ctx.globalAlpha = hi !== null ? 0.34 : 0.82;
-      ctx.strokeStyle = dark ? "rgba(18,20,23,0.45)" : "rgba(255,255,255,0.5)";
+      ctx.strokeStyle = "rgba(6,10,19,0.45)";
       ctx.lineWidth = 0.6;
       this.drawRings(rings, w, h);
     }
@@ -114,7 +113,7 @@ export class WorldBordersMap {
       const polity = this.areas.polities[hi];
       ctx.globalAlpha = 1;
       ctx.fillStyle = polity ? polity.color : "#b85a2b";
-      ctx.strokeStyle = dark ? "#ffffff" : "#17191c";
+      ctx.strokeStyle = "#ffffff";
       ctx.lineWidth = 1.8;
       for (const rings of highlighted) {
         this.drawRings(rings, w, h);

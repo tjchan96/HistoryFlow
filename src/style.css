@@ -1,25 +1,15 @@
 :root {
-  --bg: #faf8f4;
-  --surface: #ffffff;
-  --ink: #17191c;
-  --muted: #5a626e;
-  --line: #e4dfd5;
-  --accent: #b85a2b;
-  --blue: #1e5b8a;
+  color-scheme: dark;
+  --bg: #060a13;
+  --surface: #0c1322;
+  --ink: #e9eef7;
+  --muted: #98a6bf;
+  --line: #1d2941;
+  --accent: #f08a4b;
+  --blue: #5b9dff;
+  --button: #1f5fbf;
   --radius: 12px;
   --max: 1320px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121417;
-    --surface: #1a1d22;
-    --ink: #f1efe9;
-    --muted: #a3aab5;
-    --line: #2b3038;
-    --accent: #e08252;
-    --blue: #5ba4dc;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -51,8 +41,12 @@ body {
   background: var(--surface);
 }
 
+.topbar .container {
+  max-width: 1320px;
+}
+
 .topbar-inner {
-  height: 58px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -60,41 +54,52 @@ body {
 }
 
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
   text-decoration: none;
   color: var(--ink);
   font-weight: 700;
-  font-size: 15px;
-}
-
-.brand-mark {
-  width: 14px;
-  height: 14px;
-  border-radius: 3px;
-  background: linear-gradient(135deg, var(--blue) 50%, var(--accent) 50%);
+  font-size: 20px;
+  letter-spacing: -0.01em;
 }
 
 .nav {
   display: flex;
-  gap: 20px;
+  align-self: stretch;
+  gap: 28px;
 }
 
 .nav a {
+  display: flex;
+  align-items: center;
   text-decoration: none;
   color: var(--muted);
-  font-weight: 500;
-  font-size: 14px;
-  padding: 4px 2px;
+  font-weight: 600;
+  font-size: 16px;
+  border-bottom: 2px solid transparent;
+  border-top: 2px solid transparent;
 }
 
-.nav a.active,
 .nav a:hover,
 .nav a:focus-visible {
   color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+}
+
+.nav a.active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+@media (max-width: 480px) {
+  .brand {
+    font-size: 17px;
+  }
+
+  .nav {
+    gap: 18px;
+  }
+
+  .nav a {
+    font-size: 15px;
+  }
 }
 
 .workspace {
@@ -166,7 +171,7 @@ h1 {
 }
 
 .seg button.active {
-  background: var(--blue);
+  background: var(--button);
   color: #ffffff;
 }
 

@@ -344,10 +344,9 @@ export class StreamChart {
     const h = rect.height;
     if (w <= 0 || h <= 0) return;
 
-    const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const bg = dark ? "#16191e" : "#fcfaf6";
-    const axisInk = dark ? "#9aa3af" : "#5a626e";
-    const gridLine = dark ? "rgba(255,255,255,0.08)" : "rgba(0,0,0,0.07)";
+    const bg = "#0c1322";
+    const axisInk = "#98a6bf";
+    const gridLine = "rgba(255,255,255,0.08)";
 
     ctx.fillStyle = bg;
     ctx.fillRect(0, 0, w, h);
@@ -446,7 +445,7 @@ export class StreamChart {
     // Draw active year hairline
     if (activeYi !== null && activeYi >= iStart && activeYi <= iEnd) {
       const y = this.yiToY(activeYi, h);
-      ctx.strokeStyle = this.pinnedYearIdx !== null ? "#b85a2b" : dark ? "#ffffff" : "#17191c";
+      ctx.strokeStyle = this.pinnedYearIdx !== null ? "#b85a2b" : "#ffffff";
       ctx.lineWidth = this.pinnedYearIdx !== null ? 2 : 1.25;
       ctx.beginPath();
       ctx.moveTo(chartX, y);
@@ -455,7 +454,7 @@ export class StreamChart {
 
       // Year badge on axis
       const label = formatYear(this.data.years[activeYi]);
-      ctx.fillStyle = this.pinnedYearIdx !== null ? "#b85a2b" : "#1e5b8a";
+      ctx.fillStyle = this.pinnedYearIdx !== null ? "#b85a2b" : "#1f5fbf";
       ctx.fillRect(4, y - 9, this.AXIS_W - 10, 18);
       ctx.fillStyle = "#ffffff";
       ctx.font = "600 10px -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif";
